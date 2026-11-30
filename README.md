@@ -1,5 +1,9 @@
 # joveleaf
 
+<img src="https://img.shields.io/badge/Go-1.26+-FFA500?style=flat" alt="Go Version"> <img src="https://img.shields.io/github/v/release/wmentor/joveleaf?label=Release&color=FFA500&style=flat" alt="Latest Release"> <img src="https://img.shields.io/badge/License-MIT-FFA500?style=flat" alt="MIT License"> <img src="https://img.shields.io/badge/CI-OK-FFA500?style=flat" alt="CI OK"> <img src="https://img.shields.io/badge/CGO-NO-FFA500?style=flat" alt="CGO NO"> <img src="https://img.shields.io/badge/Code%20coverage-80%25-FFA500?style=flat" alt="Code coverage"> <img src="https://img.shields.io/github/stars/wmentor/joveleaf?label=Stars&color=FFA500&style=flat" alt="GitHub Stars"> <img src="https://img.shields.io/badge/PRs-welcome-FFA500?style=flat" alt="PRs Welcome">
+
+---
+
 A Go library for reading Jupyter Notebook (`.ipynb`) files and converting their content to Markdown.
 
 ## Features
